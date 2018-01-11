@@ -1,5 +1,3 @@
-## Installation
-
 Installation depends on your desktop platform:
 
 - OSX - JaMLin Editor-darwin-x64-version.zip - unzip, copy to your application folder and run to see home screen.
